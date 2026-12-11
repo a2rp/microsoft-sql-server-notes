@@ -123,11 +123,15 @@ WHERE ProductId = 1;
 ~~~
 3.
 ~~~sql
+SELECT ProductId, ProductName
+FROM inventory.Product
+WHERE IsActive = 0;
+
 UPDATE inventory.Product
-SET IsActive = 0
+SET UnitPrice = UnitPrice * 1.01
 WHERE IsActive = 0;
 ~~~
-This is intentionally a no-op example; a useful assignment would set a different value, such as a reviewed target subset. Always inspect the predicate.
+The preview and update use the same predicate. Run this only in the practice database; in real work, choose and verify the intended inactive products.
 4. It changes every row in the target table.
 5.
 ~~~sql
@@ -170,3 +174,4 @@ The rollback is deliberate because this is a practice exercise. In real work, co
 - [UPDATE](https://learn.microsoft.com/en-us/sql/t-sql/queries/update-transact-sql)
 - [DELETE](https://learn.microsoft.com/en-us/sql/t-sql/statements/delete-transact-sql)
 - [OUTPUT clause](https://learn.microsoft.com/en-us/sql/t-sql/queries/output-clause-transact-sql)
+
