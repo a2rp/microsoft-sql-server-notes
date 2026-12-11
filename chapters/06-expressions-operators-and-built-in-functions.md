@@ -9,7 +9,7 @@ SELECT
     19 + 4 AS Addition,
     19 - 4 AS Subtraction,
     19 * 4 AS Multiplication,
-    19 / 4 ASIntegerDivision,
+    19 / 4 AS IntegerDivision,
     19 % 4 AS Remainder,
     19.0 / 4 AS DecimalDivision;
 ~~~
@@ -168,3 +168,4 @@ FROM inventory.Product;
 - [Date and time functions](https://learn.microsoft.com/en-us/sql/t-sql/functions/date-and-time-data-types-and-functions-transact-sql)
 - [CAST and CONVERT](https://learn.microsoft.com/en-us/sql/t-sql/functions/cast-and-convert-transact-sql)
 - [CASE expression](https://learn.microsoft.com/en-us/sql/t-sql/language-elements/case-transact-sql)
+
