@@ -9,13 +9,8 @@ Run this only in SqlLearning or another disposable practice database. The setup 
 ## Step 1: create the schema
 
 ~~~sql
-IF SCHEMA_ID(N'capstone') IS NOT NULL
-BEGIN
-    DROP SCHEMA capstone;
-END;
-GO
-
-CREATE SCHEMA capstone;
+IF SCHEMA_ID(N'capstone') IS NULL
+    EXEC(N'CREATE SCHEMA capstone');
 GO
 ~~~
 
