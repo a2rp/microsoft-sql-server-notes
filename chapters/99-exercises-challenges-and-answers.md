@@ -2,7 +2,7 @@
 
 Use SqlLearning and the practice tables from the chapters. If you do not have them, use the schemas in the corresponding chapters. Keep all changes in a disposable database. Read each problem first, try it without the answer, then compare and explain the result.
 
-## Set A: SELECT and filtering
+## Exercises: Set A — SELECT and filtering
 
 1. Return product names and prices for active products.
 2. Find products priced between 20 and 100 inclusive.
@@ -185,3 +185,4 @@ ORDER BY CategoryId;
 ## Review checklist
 
 You have practiced selecting, filtering, sorting, grouping, joining, constraints, safe changes, transactions, application parameters, and basic design. For further practice, add your own test rows, write a query first, predict its output, execute it, and compare. Keep the answer key as a way to check reasoning, not as a substitute for experimentation.
+
