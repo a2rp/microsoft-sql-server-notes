@@ -4,7 +4,7 @@
 
 Build a small database for products, stock locations, and customer orders. The capstone combines tables, keys, constraints, queries, joins, aggregates, transactions, and stored procedures from earlier chapters.
 
-Run this only in SqlLearning or another disposable practice database. The setup script drops the capstone schema if it exists, so it deletes all objects and sample data in that schema.
+Run this only in SqlLearning or another disposable practice database. The setup creates objects once; if you rerun it, existing tables will cause errors. Inspect the target database before any cleanup and remove only disposable capstone tables in dependency order.
 
 ## Step 1: create the schema
 
@@ -283,3 +283,4 @@ Use Stock with a composite primary key (WarehouseId, ProductId), plus foreign ke
 - [Transactions and locking](https://learn.microsoft.com/en-us/sql/relational-databases/sql-server-transaction-locking-and-row-versioning-guide)
 - [SCOPE_IDENTITY](https://learn.microsoft.com/en-us/sql/t-sql/functions/scope-identity-transact-sql)
 - [CREATE PROCEDURE](https://learn.microsoft.com/en-us/sql/t-sql/statements/create-procedure-transact-sql)
+
