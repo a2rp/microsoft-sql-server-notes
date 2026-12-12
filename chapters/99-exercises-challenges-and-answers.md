@@ -186,3 +186,7 @@ ORDER BY CategoryId;
 
 You have practiced selecting, filtering, sorting, grouping, joining, constraints, safe changes, transactions, application parameters, and basic design. For further practice, add your own test rows, write a query first, predict its output, execute it, and compare. Keep the answer key as a way to check reasoning, not as a substitute for experimentation.
 
+
+## References
+
+- [Microsoft Learn: SQL Server documentation](https://learn.microsoft.com/sql/sql-server/); [SQL Server sample databases](https://learn.microsoft.com/sql/samples/)

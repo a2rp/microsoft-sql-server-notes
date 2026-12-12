@@ -205,3 +205,7 @@ FROM Ranked
 WHERE RowNumber <= 3
 ORDER BY CategoryId, RowNumber;
 ~~~
+
+## References
+
+- [Microsoft Learn: SQL Server documentation](https://learn.microsoft.com/sql/sql-server/); [T-SQL reference](https://learn.microsoft.com/sql/t-sql/language-reference)
